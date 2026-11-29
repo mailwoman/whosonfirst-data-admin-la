@@ -9,6 +9,18 @@
     "geom:bbox":"105.28968,17.33907,105.28968,17.33907",
     "geom:latitude":17.33907,
     "geom:longitude":105.28968,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Ban Mai",
+    "gn:country_code":"LA",
+    "gn:dem":173,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13433866,
+    "gn:latitude":17.33907,
+    "gn:longitude":105.28968,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ban Mai",
+    "gn:timezone":"Asia/Vientiane",
     "iso:country":"LA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1092031145 (Mahaxai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13433866: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13433866"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895036320,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795932820,
     "wof:name":"Ban Mai",
     "wof:parent_id":1092031145,
     "wof:placetype":"locality",

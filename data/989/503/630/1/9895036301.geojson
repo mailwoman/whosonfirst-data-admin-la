@@ -9,6 +9,18 @@
     "geom:bbox":"101.54871,18.945,101.54871,18.945",
     "geom:latitude":18.945,
     "geom:longitude":101.54871,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Ban Viangxai",
+    "gn:country_code":"LA",
+    "gn:dem":728,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13433466,
+    "gn:latitude":18.945,
+    "gn:longitude":101.54871,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ban Viangxai",
+    "gn:timezone":"Asia/Vientiane",
     "iso:country":"LA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1092031375 (Phiang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13433466: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13433466"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895036301,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795932820,
     "wof:name":"Ban Viangxai",
     "wof:parent_id":1092031375,
     "wof:placetype":"locality",

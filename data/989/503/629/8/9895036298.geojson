@@ -9,6 +9,18 @@
     "geom:bbox":"105.93192,15.24856,105.93192,15.24856",
     "geom:latitude":15.24856,
     "geom:longitude":105.93192,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Ban Nongkok",
+    "gn:country_code":"LA",
+    "gn:dem":237,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13433389,
+    "gn:latitude":15.24856,
+    "gn:longitude":105.93192,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ban Nongkok",
+    "gn:timezone":"Asia/Vientiane",
     "iso:country":"LA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1092027009 (Bachiangchareunsouk), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13433389: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13433389"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895036298,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795932820,
     "wof:name":"Ban Nongkok",
     "wof:parent_id":1092027009,
     "wof:placetype":"locality",

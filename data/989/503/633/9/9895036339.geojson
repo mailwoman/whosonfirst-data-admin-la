@@ -9,7 +9,19 @@
     "geom:bbox":"106.57752,16.62478,106.57752,16.62478",
     "geom:latitude":16.62478,
     "geom:longitude":106.57752,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Ban Dansavan",
+    "gn:country_code":"LA",
+    "gn:dem":195,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13546106,
+    "gn:latitude":16.62478,
+    "gn:longitude":106.57752,
+    "gn:modification_date":"2026-04-30",
+    "gn:name":"Ban Dansavan",
     "gn:population":1868,
+    "gn:timezone":"Asia/Vientiane",
     "iso:country":"LA",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092026919 (Xepon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13546106: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13546106"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895036339,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795932820,
     "wof:name":"Ban Dansavan",
     "wof:parent_id":1092026919,
     "wof:placetype":"locality",

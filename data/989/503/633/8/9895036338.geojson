@@ -9,6 +9,18 @@
     "geom:bbox":"104.5248,20.21291,104.5248,20.21291",
     "geom:latitude":20.21291,
     "geom:longitude":104.5248,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Ban Nayang",
+    "gn:country_code":"LA",
+    "gn:dem":901,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13434602,
+    "gn:latitude":20.21291,
+    "gn:longitude":104.5248,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ban Nayang",
+    "gn:timezone":"Asia/Vientiane",
     "iso:country":"LA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1092031621 (Viangxai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13434602: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13434602"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895036338,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795932820,
     "wof:name":"Ban Nayang",
     "wof:parent_id":1092031621,
     "wof:placetype":"locality",

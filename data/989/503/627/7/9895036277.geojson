@@ -9,6 +9,18 @@
     "geom:bbox":"102.50608,21.07833,102.50608,21.07833",
     "geom:latitude":21.07833,
     "geom:longitude":102.50608,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Khoa",
+    "gn:country_code":"LA",
+    "gn:dem":394,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":1655189,
+    "gn:latitude":21.07833,
+    "gn:longitude":102.50608,
+    "gn:modification_date":"2016-09-08",
+    "gn:name":"Khoa",
+    "gn:timezone":"Asia/Vientiane",
     "iso:country":"LA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1092027913 (Khoa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1655189: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1655189"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895036277,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795932820,
     "wof:name":"Khoa",
     "wof:parent_id":1092027913,
     "wof:placetype":"locality",

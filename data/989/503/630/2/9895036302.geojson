@@ -9,6 +9,18 @@
     "geom:bbox":"105.40572,16.37064,105.40572,16.37064",
     "geom:latitude":16.37064,
     "geom:longitude":105.40572,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Ban Nagnang",
+    "gn:country_code":"LA",
+    "gn:dem":127,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13433475,
+    "gn:latitude":16.37064,
+    "gn:longitude":105.40572,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ban Nagnang",
+    "gn:timezone":"Asia/Vientiane",
     "iso:country":"LA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1092030585 (Xonbouri), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13433475: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13433475"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895036302,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795932820,
     "wof:name":"Ban Nagnang",
     "wof:parent_id":1092030585,
     "wof:placetype":"locality",

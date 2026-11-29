@@ -9,7 +9,19 @@
     "geom:bbox":"102.64191,18.62171,102.64191,18.62171",
     "geom:latitude":18.62171,
     "geom:longitude":102.64191,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Donesayoudoom",
+    "gn:country_code":"LA",
+    "gn:dem":183,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13631632,
+    "gn:latitude":18.62171,
+    "gn:longitude":102.64191,
+    "gn:modification_date":"2026-05-01",
+    "gn:name":"Donesayoudoom",
     "gn:population":509,
+    "gn:timezone":"Asia/Vientiane",
     "iso:country":"LA",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092027131 (Keo-Oudom), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13631632: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13631632"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895036345,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795932820,
     "wof:name":"Donesayoudoom",
     "wof:parent_id":1092027131,
     "wof:placetype":"locality",

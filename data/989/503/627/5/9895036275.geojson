@@ -9,7 +9,19 @@
     "geom:bbox":"103.99378,18.32459,103.99378,18.32459",
     "geom:latitude":18.32459,
     "geom:longitude":103.99378,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Pakkading",
+    "gn:country_code":"LA",
+    "gn:dem":158,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":1654401,
+    "gn:latitude":18.32459,
+    "gn:longitude":103.99378,
+    "gn:modification_date":"2026-06-01",
+    "gn:name":"Pakkading",
     "gn:population":2176,
+    "gn:timezone":"Asia/Vientiane",
     "iso:country":"LA",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092030835 (Pakkading), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1654401: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1654401"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895036275,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795932820,
     "wof:name":"Pakkading",
     "wof:parent_id":1092030835,
     "wof:placetype":"locality",

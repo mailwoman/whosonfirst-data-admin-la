@@ -9,6 +9,18 @@
     "geom:bbox":"104.22379,20.40677,104.22379,20.40677",
     "geom:latitude":20.40677,
     "geom:longitude":104.22379,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Viangxai",
+    "gn:country_code":"LA",
+    "gn:dem":882,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":1955334,
+    "gn:latitude":20.40677,
+    "gn:longitude":104.22379,
+    "gn:modification_date":"2016-09-09",
+    "gn:name":"Viangxai",
+    "gn:timezone":"Asia/Vientiane",
     "iso:country":"LA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1092031621 (Viangxai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1955334: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1955334"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895036279,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795932820,
     "wof:name":"Viangxai",
     "wof:parent_id":1092031621,
     "wof:placetype":"locality",

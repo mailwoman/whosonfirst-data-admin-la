@@ -9,7 +9,19 @@
     "geom:bbox":"102.68038,18.48445,102.68038,18.48445",
     "geom:latitude":18.48445,
     "geom:longitude":102.68038,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Mai",
+    "gn:country_code":"LA",
+    "gn:dem":228,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13631631,
+    "gn:latitude":18.48445,
+    "gn:longitude":102.68038,
+    "gn:modification_date":"2026-05-01",
+    "gn:name":"Mai",
     "gn:population":510,
+    "gn:timezone":"Asia/Vientiane",
     "iso:country":"LA",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092027131 (Keo-Oudom), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13631631: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13631631"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895036344,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795932820,
     "wof:name":"Mai",
     "wof:parent_id":1092027131,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"106.58,14.683,106.58,14.683",
     "geom:latitude":14.683,
     "geom:longitude":106.58,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Sanamxai",
+    "gn:country_code":"LA",
+    "gn:dem":92,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":9948248,
+    "gn:latitude":14.683,
+    "gn:longitude":106.58,
+    "gn:modification_date":"2015-01-09",
+    "gn:name":"Sanamxai",
+    "gn:timezone":"Asia/Vientiane",
     "iso:country":"LA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1092028807 (Sanamxai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 9948248: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/9948248"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895036280,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795932820,
     "wof:name":"Sanamxai",
     "wof:parent_id":1092028807,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"101.4588,20.57054,101.4588,20.57054",
     "geom:latitude":20.57054,
     "geom:longitude":101.4588,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Ban Lao",
+    "gn:country_code":"LA",
+    "gn:dem":520,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13434145,
+    "gn:latitude":20.57054,
+    "gn:longitude":101.4588,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ban Lao",
+    "gn:timezone":"Asia/Vientiane",
     "iso:country":"LA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1092027579 (Nale), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13434145: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13434145"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895036334,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795932820,
     "wof:name":"Ban Lao",
     "wof:parent_id":1092027579,
     "wof:placetype":"locality",
