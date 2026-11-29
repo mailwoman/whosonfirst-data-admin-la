@@ -9,6 +9,18 @@
     "geom:bbox":"104.50815,20.64429,104.50815,20.64429",
     "geom:latitude":20.64429,
     "geom:longitude":104.50815,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Ban Pakhom",
+    "gn:country_code":"LA",
+    "gn:dem":483,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13434510,
+    "gn:latitude":20.64429,
+    "gn:longitude":104.50815,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ban Pakh\u00f4m",
+    "gn:timezone":"Asia/Vientiane",
     "iso:country":"LA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1092026741 (Sopbao), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13434510: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13434510"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895036337,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795932820,
     "wof:name":"Ban Pakh\u00f4m",
     "wof:parent_id":1092026741,
     "wof:placetype":"locality",

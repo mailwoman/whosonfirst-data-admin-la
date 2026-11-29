@@ -9,6 +9,18 @@
     "geom:bbox":"105.78924,15.46963,105.78924,15.46963",
     "geom:latitude":15.46963,
     "geom:longitude":105.78924,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Ban Hat",
+    "gn:country_code":"LA",
+    "gn:dem":119,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13433230,
+    "gn:latitude":15.46963,
+    "gn:longitude":105.78924,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ban Hat",
+    "gn:timezone":"Asia/Vientiane",
     "iso:country":"LA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1092029399 (Khongxedon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13433230: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13433230"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895036284,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795932820,
     "wof:name":"Ban Hat",
     "wof:parent_id":1092029399,
     "wof:placetype":"locality",

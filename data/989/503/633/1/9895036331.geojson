@@ -9,6 +9,18 @@
     "geom:bbox":"106.64166,16.06074,106.64166,16.06074",
     "geom:latitude":16.06074,
     "geom:longitude":106.64166,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Ban Bong",
+    "gn:country_code":"LA",
+    "gn:dem":369,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13434053,
+    "gn:latitude":16.06074,
+    "gn:longitude":106.64166,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ban B\u00f4ng",
+    "gn:timezone":"Asia/Vientiane",
     "iso:country":"LA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1092029099 (Ta-Oy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13434053: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13434053"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895036331,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795932820,
     "wof:name":"Ban B\u00f4ng",
     "wof:parent_id":1092029099,
     "wof:placetype":"locality",

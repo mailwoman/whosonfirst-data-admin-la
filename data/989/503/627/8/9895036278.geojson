@@ -9,7 +9,19 @@
     "geom:bbox":"103.72671,18.56286,103.72671,18.56286",
     "geom:latitude":18.56286,
     "geom:longitude":103.72671,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Borikhan",
+    "gn:country_code":"LA",
+    "gn:dem":165,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":1657897,
+    "gn:latitude":18.56286,
+    "gn:longitude":103.72671,
+    "gn:modification_date":"2025-07-15",
+    "gn:name":"Borikhan",
     "gn:population":18354,
+    "gn:timezone":"Asia/Vientiane",
     "iso:country":"LA",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092027507 (Borikhan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1657897: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1657897"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895036278,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795932820,
     "wof:name":"Borikhan",
     "wof:parent_id":1092027507,
     "wof:placetype":"locality",

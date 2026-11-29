@@ -9,6 +9,18 @@
     "geom:bbox":"100.72417,21.11593,100.72417,21.11593",
     "geom:latitude":21.11593,
     "geom:longitude":100.72417,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Ban Bo",
+    "gn:country_code":"LA",
+    "gn:dem":585,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13434112,
+    "gn:latitude":21.11593,
+    "gn:longitude":100.72417,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ban Bo",
+    "gn:timezone":"Asia/Vientiane",
     "iso:country":"LA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1092026435 (Long), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13434112: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13434112"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895036333,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795932820,
     "wof:name":"Ban Bo",
     "wof:parent_id":1092026435,
     "wof:placetype":"locality",
