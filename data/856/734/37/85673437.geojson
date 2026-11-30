@@ -9,7 +9,7 @@
     "geom:bbox":"101.387746,17.808259,103.515575,19.412253",
     "geom:latitude":18.712135,
     "geom:longitude":102.420414,
-    "gn:population":698254,
+    "gn:population":462142,
     "iso:country":"LA",
     "label:eng_x_preferred_longname":[
         "Viangchan Province"
@@ -23,6 +23,33 @@
     "lbl:latitude":18.846354,
     "lbl:longitude":102.315852,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1652238: \"462142\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/1652238"
+        },
+        {
+            "citation":"GeoNames row 1904618: \"Vientiane Prefecture\"",
+            "property":"name:eng_x_variant",
+            "url":"https://www.geonames.org/1904618"
+        },
+        {
+            "citation":"GeoNames row 1904618: \"lo\t\u0e99\u0eb0\u0e84\u0ead\u0e99\u0eab\u0ebc\u0ea7\u0e87\u0ea7\u0ebd\u0e87\u0e88\u0eb1\u0e99 (geonames-alternate/LA.txt row 17889937)\"",
+            "property":"name:lao_x_preferred",
+            "url":"https://www.geonames.org/1904618"
+        },
+        {
+            "citation":"GeoNames row 1652238: \"lo\t\u0ec1\u0e82\u0ea7\u0e87\u0ea7\u0ebd\u0e87\u0e88\u0eb1\u0e99 (geonames-alternate/LA.txt row 17885537)\"",
+            "property":"name:lao_x_preferred",
+            "url":"https://www.geonames.org/1652238"
+        },
+        {
+            "citation":"GeoNames row 1652238: \"en\tVientiane Province\tisPreferredName=1 (geonames-alternate/LA.txt row 8487020)\"",
+            "property":"name:eng_x_variant",
+            "url":"https://www.geonames.org/1652238"
+        }
+    ],
     "meso:name_loc":"\u0ea7\u0ebd\u0e87\u0e88\u0eb1\u0e99",
     "mps:latitude":18.792747,
     "mps:longitude":102.501781,
@@ -55,8 +82,8 @@
         "Viangchan"
     ],
     "name:eng_x_variant":[
-        "Vientiane Prefecture",
-        "Vientiane"
+        "Vientiane",
+        "Vientiane Province"
     ],
     "name:epo_x_preferred":[
         "Prefektejo Vjentiano"
@@ -98,7 +125,7 @@
         "Biyentiyan"
     ],
     "name:lao_x_preferred":[
-        "\u0e99\u0eb0\u0e84\u0ead\u0e99\u0eab\u0ebc\u0ea7\u0e87\u0ea7\u0ebd\u0e87\u0e88\u0eb1\u0e99"
+        "\u0ec1\u0e82\u0ea7\u0e87\u0ea7\u0ebd\u0e87\u0e88\u0eb1\u0e99"
     ],
     "name:lit_x_preferred":[
         "Vientiano prefekt\u016bra"
@@ -261,12 +288,12 @@
     "wof:lang_x_spoken":[
         "lao"
     ],
-    "wof:lastmodified":1695884804,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vientiane",
     "wof:parent_id":85632241,
     "wof:placetype":"region",
-    "wof:population":698254,
-    "wof:population_rank":11,
+    "wof:population":462142,
+    "wof:population_rank":10,
     "wof:repo":"whosonfirst-data-admin-la",
     "wof:shortcode":"VI",
     "wof:superseded_by":[],

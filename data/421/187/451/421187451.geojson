@@ -13,6 +13,13 @@
     "lbl:bbox":"101.130813,21.166172,101.170813,21.206172",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1655107: \"Muang Sing\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1655107"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -87,6 +94,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":1655107,
         "gp:id":1139814,
         "qs_pg:id":1083516,
         "wd:id":"Q1018697"
@@ -104,7 +112,7 @@
         }
     ],
     "wof:id":421187451,
-    "wof:lastmodified":1690938502,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muang Sing",
     "wof:parent_id":1092030925,
     "wof:placetype":"locality",
